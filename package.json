@@ -1,0 +1,36 @@
+{
+  "name": "isthor",
+  "version": "1.0.0",
+  "description": "Minimalist reactive state management powered by Zod and Proxies.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc -w",
+    "prepublishOnly": "bun run build"
+  },
+  "keywords": [
+    "react",
+    "state",
+    "management",
+    "zod",
+    "proxy",
+    "reactive"
+  ],
+  "author": "Zaqueu Nilton",
+  "license": "MIT",
+  "dependencies": {
+    "zod": "^3.0.0"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "react": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}
