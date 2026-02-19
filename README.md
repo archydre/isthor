@@ -41,7 +41,7 @@ export const [user, useUser] = isthor(UserSchema, {
 
 ### 2. Consume and Update in React
 
-```typescript
+```tsx
 import { user, useUser } from "./store";
 
 export default function App() {
@@ -49,12 +49,12 @@ export default function App() {
 
   return (
     <div>
-      <h1>{state.name}: {state.points}pts</h1>
+      <h1>
+        {state.name}: {state.points}pts
+      </h1>
 
       {/* Update the object directly! */}
-      <button onClick={() => user.points++}>
-        Add Point
-      </button>
+      <button onClick={() => user.points++}>Add Point</button>
 
       <input
         onChange={(e) => (user.name = e.target.value)}
